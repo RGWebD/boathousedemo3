@@ -67,6 +67,7 @@ REVIEWS=[
  ("Yousef Al-khalifah","melbourne","My boat trailer snapped an axle and from the time Mr. Josh picked up the phone (when I was on roadside confused how to proceed) to when I was checking out with all my new parts and a greater knowledge of the task, they contributed continued to impress."),
  ("Richard Wilder","jacksonville","So much knowledge with the staff. They have all the things I need to do my boat repairs. If they don't have it, they'll get it for you."),
  ("David Ruppel","jacksonville","This place is great! I love a locally owned business with the most helpful and knowledgeable staff ever. All my trailer parts were properly sourced and allowed me to complete my job ahead of time."),
+ ("marsrangerr","jacksonville","I've been coming here since moving to the west side of JAX. 6 years and they are the best. Jim has walked me through rebuilding fuel systems, patching fiberglass, even giving me advise when buying a new boat!"),
  ("Ira Himelright","melbourne","Excellent Friendly Customer Service! Super knowledgeable staff. Huge inventory. If they don't have it you probably don't need it!!"),
  ("kaine danielson","jacksonville","Jonathan made sure I got my last minute parts right at closing. Amazing customer service and got me everything I needed to get on the water. Great store great people."),
  ("Randy Lerch","melbourne","They had enough staff that was very friendly and actually wanted to help me find whatever I needed… Boathouse Discount Marine had the best price in the area."),
@@ -107,4 +108,13 @@ AREAS=[
    "When the Beach Boulevard store moved, it moved here to 5615 Blanding Blvd. — so this is the Jacksonville store for parts, trailer supplies and marine accessories."],
   ["oem-parts","marine-supplies","trailer-repair-parts"]),
 ]
-PHOTOS=[("store-tackle","Life jackets, rods and tackle on the sales floor"),("store-rods","Rod racks and supply aisles"),("store-aisle","Lures, tackle and the store's captain greeting customers")]
+PHOTOS=[("jax-storefront","Jacksonville storefront on Blanding Blvd."),("outboards-showroom","Outboard motors on display in the Melbourne showroom"),("melbourne-sales-floor","Inside the Melbourne store"),("mlb-storefront","Melbourne storefront on Harbor City Blvd.")]
+GALLERY=[("jax-storefront","Jacksonville storefront on Blanding Blvd.","jacksonville"),("outboards-showroom","Outboard motors on display in the Melbourne showroom","melbourne"),("melbourne-sales-floor","Inside the Melbourne store","melbourne"),("mlb-storefront","Melbourne storefront on Harbor City Blvd.","melbourne"),("tackle-wall","Tackle and lure wall","melbourne"),("rope-spools","Rope and line by the spool","melbourne"),("hardware-fittings","Hardware and fittings aisle","melbourne"),("cleaners-oils","Cleaners, oils and additives on the shelf","melbourne"),("parts-bins","Boxed parts on the shelves","melbourne"),("seating","Boat seats and seating","melbourne"),("jon-boats","Aluminum jon boats stacked outside","jacksonville"),("honda-outboards","Honda outboards on display","jacksonville"),("rod-wall","Fishing rod wall","jacksonville"),("life-jackets","Life jackets and safety gear","jacksonville"),("batteries","Marine batteries in stock","jacksonville"),("paint-coatings","Bottom paint and coatings","jacksonville"),("marine-fluids","Marine oils and fluids","jacksonville"),("fasteners","Fasteners and small parts wall","jacksonville"),("store-tackle","Life jackets, rods and tackle on the sales floor",""),("store-rods","Rod racks and supply aisles",""),("store-aisle","Lures, tackle and the store's captain greeting customers","")]
+SVC_PHOTO={"outboard-service-repair":("outboards-showroom","Outboard motors on display in the Melbourne showroom","Melbourne"),
+"warranty-repair":("cleaners-oils","Cleaners, oils and additives on the shelf","Melbourne service"),
+"engine-repowers":("outboards-showroom","Outboard motors on display in the Melbourne showroom","Melbourne"),
+"bottom-jobs":("paint-coatings","Bottom paint and coatings on the shelf","Both stores"),
+"electronics-installation":("batteries","Marine batteries in stock","Jacksonville"),
+"trailer-repair-parts":("jon-boats","Aluminum jon boats stacked outside the Jacksonville store","Jacksonville"),
+"oem-parts":("parts-bins","Boxed parts on the shelves","Both stores"),
+"marine-supplies":("rope-spools","Rope and line by the spool","Both stores")}
